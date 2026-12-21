@@ -1,0 +1,14 @@
+:root {
+  // ширина контейнера по макету
+  --container-width: 1160px;
+  --container-width-head: 1720px;
+
+  // отступы от края, чтобы при сжимании окна содержимое контейнера не прилипало к краям окна
+  --container-offset: 15px;
+  --font-family: "Jost", sans-serif;
+  --color-white: #fff;
+  --color-red: #d52027;
+  --color-dark: #141024;
+  --color-grey: #f9f9f9;
+  --color-input-bg: #f6f6f6;
+}

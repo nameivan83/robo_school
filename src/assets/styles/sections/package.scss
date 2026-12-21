@@ -1,0 +1,108 @@
+.package {
+  padding: 120px 0;
+
+  &__title {
+    margin-bottom: 60px;
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 50px;
+    line-height: 160%;
+    color: var(--color-dark);
+  }
+
+  &__list {
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+    gap: 40px;
+    align-items: center;
+
+    &--item {
+      grid-column: 4 span;
+      position: relative;
+      height: 460px;
+    }
+  }
+
+  &__card {
+    position: absolute;
+    top: 0;
+    left: 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+    border: 1px solid rgba(20, 16, 36, 0.2);
+    border-radius: 20px;
+    height: 460px;
+    width: 100%;
+    background-color: var(--color-white);
+    z-index: 1;
+    transition: height 0.3s ease-in-out, top 0.3s ease-in-out, background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+
+    &:hover {
+      z-index: 10;
+      background-color: var(--color-dark);
+
+      .package__card--title,
+      .package__card--price,
+      .package__card--spec {
+        color: var(--color-white);
+      }
+    }
+
+    &--title {
+      font-family: var(--font-family);
+      font-weight: 600;
+      font-size: 30px;
+      line-height: 160%;
+      text-align: center;
+      color: var(--color-dark);
+    }
+
+    &--descr {
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+
+    &--price {
+      font-family: var(--font-family);
+      font-weight: 600;
+      font-size: 50px;
+      line-height: 160%;
+      text-align: center;
+      color: var(--color-dark);
+    }
+
+    &--spec {
+      font-family: var(--font-family);
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 160%;
+      text-align: center;
+      color: var(--color-dark);
+    }
+
+    &--btn {
+      display: inline-block;
+      padding: 25px 0;
+      width: 100%;
+      font-family: var(--font-family);
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 160%;
+      text-align: center;
+      color: var(--color-white);
+      background-color: var(--color-red);
+      border-radius: 5px;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .package__card:hover,
+  .package__card:active {
+    height: 430px;
+    top: 0;
+  }
+}

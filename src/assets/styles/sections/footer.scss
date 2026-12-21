@@ -1,0 +1,50 @@
+.footer {
+  padding: 40px 0;
+  background-color: var(--color-dark);
+
+  &__container {
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  &__left {
+    flex-direction: column;
+    gap: 5px;
+    align-items: flex-start;
+
+    &--phone {
+      display: none;
+    }
+  }
+
+  &__logo {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 160%;
+    color: var(--color-white);
+  }
+
+  &__copy {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 160%;
+    text-align: center;
+    color: var(--color-white);
+    opacity: 0.7;
+  }
+
+  &__copy-bottom {
+    display: none;
+  }
+
+  &__phone {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 160%;
+    text-align: right;
+    color: var(--color-white);
+  }
+}

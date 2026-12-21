@@ -1,0 +1,11 @@
+<svg width="44" height="44" viewBox="0 0 44 44" fill="none">
+  <rect width="44" height="44" rx="10"
+    fill="rgba(255, 255, 255, 0.08)"
+    stroke="white"
+    stroke-opacity="0.4"/>
+
+  <path d="M16.5 16L27.5 27.1M16.4 27.1L27.5 16"
+    stroke="white"
+    stroke-width="2.1"
+    stroke-linecap="round"/>
+</svg>
